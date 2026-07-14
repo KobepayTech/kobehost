@@ -1,0 +1,20 @@
+# dependencies
+/node_modules
+
+# next
+/.next
+/out
+next-env.d.ts
+*.tsbuildinfo
+
+# kobehost runtime data (local JSON store, build workdirs)
+/data
+/.kobehost
+
+# env
+.env
+.env.local
+
+# logs / misc
+*.log
+.DS_Store

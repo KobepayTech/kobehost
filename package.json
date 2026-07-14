@@ -1,0 +1,28 @@
+{
+  "name": "kobehost",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hostable PaaS — deploy Git repos to Docker. A Coolify-style platform.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dockerode": "^4.0.2",
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tar-fs": "^3.0.6"
+  },
+  "devDependencies": {
+    "@types/dockerode": "^3.3.31",
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/tar-fs": "^2.0.4",
+    "typescript": "^5.5.3"
+  }
+}
